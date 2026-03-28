@@ -58,7 +58,7 @@ rho = thorn.decl("rho", [], rhs=rho_t)
 
 We will also declare a parameter, `spd`, denoting the wave speed (the `c` term in the wave equation). The `add_param` method of `ThornDef` exposes a parameter which can be set via parfile when running the simulation. The symbol returned by `add_param` is a SymPy symbol that can be used in expressions, like those returned by `decl`.
 
-```
+```py
 spd = thorn.add_param("spd", default=1.0, desc="The wave speed")
 ```
 
